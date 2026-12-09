@@ -30,4 +30,9 @@
   if (f) f.addEventListener('submit', function (e) {
     e.preventDefault(); document.getElementById('ok').style.display = 'block';
   });
+  var pg = document.querySelector('.progress');
+  if (pg) window.addEventListener('scroll', function () {
+    var h = document.documentElement.scrollHeight - innerHeight;
+    pg.style.width = (h > 0 ? Math.min(100, scrollY / h * 100) : 0) + '%';
+  }, { passive: true });
 })();

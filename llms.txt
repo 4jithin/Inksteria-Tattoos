@@ -1,0 +1,18 @@
+# Inksteria Tattoos
+
+> Tattoo studio in Kochi, Kerala, India. Custom tattoos, flash, cover-ups, fine line, realism, Japanese and blackwork, by appointment.
+
+- Location: Kochi, Kerala, India. Map: https://maps.app.goo.gl/Xvh5JZir5DjRaJf76?g_st=ic
+- Contact: WhatsApp and phone +91 8606742552. Instagram: https://www.instagram.com/inksteriatattoo/
+- Artist: Alen Alex, resident tattoo artist, 50+ clients.
+- Booking: by appointment via the website or WhatsApp.
+
+## Pages
+- [Home](https://www.your-domain.com/): studio overview, FAQ and facts
+- [Work](https://www.your-domain.com/work.html): portfolio by style
+- [Services](https://www.your-domain.com/services.html): tattoos, add-ons, aftercare, art shop
+- [Book an appointment](https://www.your-domain.com/book.html): booking form, contact and how to start a tattoo
+- [Stories](https://www.your-domain.com/stories.html): tattoo history and style guides
+- [Blood, Ash and Eternity](https://www.your-domain.com/story-5000-years-of-tattooing.html): the 5,000-year history of tattooing
+- [Beyond the Needle](https://www.your-domain.com/story-tattoo-styles-hidden-history.html): origins of fine line, realism, Japanese and blackwork
+- [How to Start a Tattoo](https://www.your-domain.com/story-how-to-start-a-tattoo.html): why people get tattooed and five steps to a meaningful design
